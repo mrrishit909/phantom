@@ -1,0 +1,22 @@
+{
+ "slate.glb": {
+  "tris": 24,
+  "bytes": 3796,
+  "materials": [
+   "SlateBoard",
+   "SlateStripe"
+  ],
+  "missing": [],
+  "orphans": []
+ },
+ "dolly-rig.glb": {
+  "tris": 136,
+  "bytes": 11276,
+  "materials": [
+   "DollyMetal",
+   "KodakAmber"
+  ],
+  "missing": [],
+  "orphans": []
+ }
+}

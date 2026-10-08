@@ -1,0 +1,35 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "PHANTOM API",
+  "version": "1.0.0",
+  "description": "Synthetic film previsualization shot list."
+ },
+ "paths": {
+  "/v1/shots": {
+   "get": {
+    "summary": "The shot list"
+   }
+  },
+  "/v1/timeline": {
+   "get": {
+    "summary": "Active shot and progress at ?t="
+   }
+  },
+  "/v1/log": {
+   "get": {
+    "summary": "Script notes"
+   }
+  },
+  "/v1/log/{id}/notes": {
+   "post": {
+    "summary": "Add a note; requires Idempotency-Key"
+   }
+  },
+  "/v1/playback/live": {
+   "get": {
+    "summary": "WebSocket: replays the timeline (query speed=1..60)"
+   }
+  }
+ }
+}
